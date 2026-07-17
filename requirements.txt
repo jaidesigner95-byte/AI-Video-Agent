@@ -1,0 +1,45 @@
+# ===========================================
+# AI Video Agent Requirements
+# Windows 11
+# Python 3.11
+# ===========================================
+
+# ---------- AI ----------
+torch==2.2.2
+torchvision==0.17.2
+
+opencv-python==4.11.0.86
+numpy==1.26.4
+
+facenet-pytorch==2.6.0
+
+scipy==1.13.1
+scikit-learn==1.5.1
+
+Pillow==10.2.0
+
+# ---------- Utilities ----------
+tqdm==4.68.4
+psutil==7.0.0
+
+python-dotenv==1.0.1
+
+requests==2.32.4
+
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+
+PyYAML==6.0.2
+
+# ---------- Scheduling ----------
+schedule==1.2.2
+watchdog==4.0.2
+
+# ---------- UI ----------
+customtkinter==5.2.2
+
+# ---------- Database ----------
+tinydb==4.8.2
+
+# ---------- Packaging ----------
+pyinstaller==6.10.0

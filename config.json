@@ -1,0 +1,38 @@
+{
+  "app": {
+    "name": "AI Video Agent",
+    "version": "1.0.0"
+  },
+
+  "paths": {
+    "reference_folder": "models/reference",
+    "input_folder": "Google Drive/AI Video Agent/Input",
+    "output_folder": "Google Drive/AI Video Agent/Output",
+    "archive_folder": "Google Drive/AI Video Agent/Archive",
+    "temp_folder": "temp",
+    "database": "database/embeddings.pkl",
+    "log_file": "logs/app.log"
+  },
+
+  "video": {
+    "clip_duration": 5,
+    "minimum_duration": 3,
+    "maximum_duration": 10,
+    "fps_sample": 5
+  },
+
+  "recognition": {
+    "similarity_threshold": 0.65,
+    "min_face_size": 80
+  },
+
+  "scheduler": {
+    "enabled": true,
+    "interval_hours": 3
+  },
+
+  "export": {
+    "video_codec": "libx264",
+    "audio_codec": "aac"
+  }
+}
